@@ -2,16 +2,15 @@
 
 
 
-A wireless Morse key interface built around an **esp32mini microcontroller**. Connect a straight key or paddle and use it as a BLE keyboard with Notepad, supported browser-based Morse tools, or compatible Android apps.
+A wireless Morse key interface built around an **esp32mini microcontroller**. Connect a straight key or paddle and use it as a BLE key with Notepad, supported browser-based Morse tools, or compatible Android apps.
 
 **Bluetooth device name:** `MorseBle`  
 **Connection:** BLE keyboard; no separate driver installation is intended  
 **Power:** USB Type-C from a computer or a suitable power bank
 
-
-
 ## Features
 
+- Can be used as standalone CPO.
 - Supports straight keys and dual-paddle keys.
 - Selects a mode at startup with a five-way DIP switch.
 - Types decoded Morse text into Notepad in the two Notepad modes.
@@ -22,8 +21,17 @@ A wireless Morse key interface built around an **esp32mini microcontroller**. Co
 
 ### Device
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6b839d7d-ead8-4452-95cd-797ae7ca1826" width="25%" alt="top view">
+   <img width="40%" alt="PXL_20261207_062856382 PORTRAIT ORIGINAL" src="https://github.com/user-attachments/assets/f9855d8c-6b65-4bfb-8ea0-91051bf667a9" />
 </p>
+
+#### 1. Type-C connector - Power connection
+#### 2. Pins for external LED
+#### 3. Buzzer
+#### 4. Buzzer on/off
+#### 5. 3.5mm audio Jack
+#### 6. 5way DIP switch
+#### 7. esp32 mini
+<br>
 
 ### Straight-key 3.5 mm jack wiring
 <p align="center">
@@ -106,6 +114,8 @@ These are the browser destinations and key modes recorded for the project. Confi
 | [Morse Code World keyer](https://morsecode.world/international/trainer/keyer.html) | Yes | Yes | Type 4 |
 | [Morse Halb](https://morse.halb.it/) | Yes | Yes | Type 3 |
 | [CW Open Shack chat](https://cw.openshack.com/cwchat/) | Yes | Yes | Type 4 |
+
+https://morse.halb.it
 
 ## Android apps
 
