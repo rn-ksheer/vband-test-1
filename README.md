@@ -24,13 +24,13 @@ A wireless Morse key interface built around an **esp32mini microcontroller**. Co
    <img width="40%" alt="PXL_20261207_062856382 PORTRAIT ORIGINAL" src="https://github.com/user-attachments/assets/f9855d8c-6b65-4bfb-8ea0-91051bf667a9" />
 </p>
 
-#### 1. Type-C connector - Power connection
-#### 2. Pins for external LED
-#### 3. Buzzer
-#### 4. Buzzer on/off
-#### 5. 3.5mm audio Jack
-#### 6. 5way DIP switch
-#### 7. esp32 mini
+- 1- Type-C connector - Power connection
+- 2- Pins for external LED
+- 3- Buzzer
+- 4- Buzzer on/off
+- 5- 3.5mm audio Jack
+- 6- 5way DIP switch
+- 7- esp32 mini
 <br>
 
 ### Straight-key 3.5 mm jack wiring
