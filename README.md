@@ -1,5 +1,4 @@
-# Wireless Morse Adapter <img width="10%" alt="morsekey" src="https://github.com/user-attachments/assets/745eacf0-a935-4d2f-8c18-5d31fdf1e035" />
-
+# Wireless Morse Adapter <img width="10%" alt="morsekey" src="https://github.com/user-attachments/assets/745eacf0-a935-4d2f-8c18-5d31fdf1e035"/> $$\color{#00BFFF}{\text{ᗷy ᐯᑌ25ᖇK}}$$
 
 
 A wireless Morse key interface built around an **esp32mini microcontroller**. Connect a straight key or paddle and use it as a BLE key with Notepad, supported browser-based Morse tools, or compatible Android apps.
@@ -18,6 +17,11 @@ A wireless Morse key interface built around an **esp32mini microcontroller**. Co
 - Includes a buzzer & a status LED.
 - Enable/Disable the buzzer using a jumper.
 - Can be powered from a computer or a power bank.
+
+> [!CAUTION]
+> **Do not connect this device to a radio.** It is not designed or intended for use with radio equipment.
+
+<br>
 
 ### Device
 <p align="center">
